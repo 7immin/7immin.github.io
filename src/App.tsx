@@ -495,7 +495,7 @@ export default function App() {
             <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', borderTop: '1px solid var(--border)' }}>
               {[
                 { value: 1, label: '수상' },
-                { value: 0, label: '자격증'},
+                { value: 1, label: '자격증'},
                 { value: 59894840, label: '장학금' },
               ].map(({ value, label }, i) => (
                 <div key={label} style={{ padding: '22px 36px', borderRight: i < 3 ? '1px solid var(--border)' : 'none', textAlign: 'center' }}>
